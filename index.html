@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Hierarchy Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💾 Memory Hierarchy Visualizer</h1>
+    <p class="subtitle">See how data moves through Registers → Cache → RAM → Disk</p>
+
+    <div class="pyramid">
+      <div class="level" id="registers">Registers (Fastest)</div>
+      <div class="level" id="cache">Cache</div>
+      <div class="level" id="ram">RAM</div>
+      <div class="level" id="disk">Disk (Slowest)</div>
+    </div>
+
+    <button id="fetchBtn" onclick="fetchData()">🚀 Fetch Data</button>
+
+    <div class="log" id="log">Click “Fetch Data” to start simulation.</div>
+
+    <div class="info">
+      <h2>📘 Memory Level Info</h2>
+      <table>
+        <tr><th>Level</th><th>Access Time</th><th>Capacity</th><th>Cost/Bit</th></tr>
+        <tr><td>Registers</td><td>~1 ns</td><td>KBs</td><td>High</td></tr>
+        <tr><td>Cache</td><td>~5 ns</td><td>MBs</td><td>Medium</td></tr>
+        <tr><td>RAM</td><td>~100 ns</td><td>GBs</td><td>Low</td></tr>
+        <tr><td>Disk</td><td>~10 ms</td><td>TBs</td><td>Very Low</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
